@@ -2,134 +2,258 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Engin Elektrik | Elektrik Arıza ve Tamirat</title>
-  <meta name="description" content="Engin Elektrik - İstanbul Anadolu Yakası elektrik arıza, tamirat ve tadilat hizmetleri.">
-  <style>
-    * {
-      box-sizing: border-box;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #f2f4f7;
-      color: #222;
-      line-height: 1.6;
-    }
+<title>Engin Elektrik | Elektrik, Uydu ve Kamera Sistemleri</title>
 
-    header {
-      background: #102b46;
-      color: white;
-      text-align: center;
-      padding: 25px 15px;
-    }
+<meta name="description" content="Engin Elektrik. İstanbul Anadolu Yakası elektrik arıza, tamirat, çanak anten, uydu ve güvenlik kamera sistemleri kurulumu. Hemen arayın.">
 
-    h1 {
-      margin: 0;
-      font-size: 32px;
-    }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-    .gallery {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 15px;
-      padding: 20px 12px;
-      background: white;
-    }
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f5f9;
+    color: #222;
+    line-height: 1.6;
+}
 
-    .gallery img {
-      width: 100%;
-      max-width: 460px;
-      height: auto;
-      border-radius: 10px;
-      object-fit: contain;
-    }
+header {
+    background: #101d35;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
 
-    main {
-      max-width: 900px;
-      margin: 20px auto;
-      padding: 25px;
-      background: white;
-      border-radius: 10px;
-    }
+header h1 {
+    font-size: 34px;
+    margin-bottom: 8px;
+}
 
-    h2 {
-      color: #102b46;
-    }
+header p {
+    font-size: 17px;
+    color: #d8e3f5;
+}
 
-    .call {
-      display: inline-block;
-      background: #16833b;
-      color: white;
-      padding: 13px 24px;
-      border-radius: 8px;
-      text-decoration: none;
-      font-weight: bold;
-      font-size: 18px;
-    }
+.phone {
+    display: inline-block;
+    margin-top: 18px;
+    background: #16a34a;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 19px;
+}
 
-    footer {
-      text-align: center;
-      background: #102b46;
-      color: white;
-      padding: 18px;
-      margin-top: 25px;
-    }
-  </style>
+.hero {
+    background: linear-gradient(135deg, #15345c, #0879b9);
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.hero h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 17px;
+    max-width: 650px;
+    margin: auto;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 18px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 27px;
+    color: #102849;
+    margin-bottom: 30px;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 22px;
+}
+
+.service-card {
+    background: white;
+    padding: 25px 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    border-bottom: 4px solid #0879b9;
+}
+
+.service-icon {
+    font-size: 65px;
+    margin-bottom: 12px;
+}
+
+.service-card h3 {
+    color: #12365e;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    color: #555;
+    font-size: 15px;
+}
+
+.about {
+    background: white;
+    border-radius: 15px;
+    padding: 30px 22px;
+    margin-top: 40px;
+    text-align: center;
+}
+
+.about h2 {
+    color: #12365e;
+    margin-bottom: 15px;
+}
+
+.areas {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.areas p {
+    color: #444;
+}
+
+.contact {
+    background: #102849;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.contact h2 {
+    margin-bottom: 15px;
+}
+
+.contact a {
+    color: white;
+    font-size: 23px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+footer {
+    background: #091629;
+    color: #ccc;
+    text-align: center;
+    padding: 18px;
+    font-size: 14px;
+}
+
+</style>
 </head>
 
 <body>
 
-  <header>
+<header>
     <h1>ENGİN ELEKTRİK</h1>
-    <p>Elektrik Arıza • Tamirat • Tadilat</p>
-  </header>
+    <p>Elektrik • Uydu • Güvenlik Kamera Sistemleri</p>
 
-  <section class="gallery">
-    <img src="file_00000000f1f881fda4c181567a8d0262.png"
-         alt="Engin Elektrik çalışması">
-    <img src="file_000000008f8c81fdb536081ae4b9d4ae.png"
-         alt="Engin Elektrik çalışması">
-  </section>
-
-  <main>
-    <h2>Elektrik Arıza ve Tamirat Hizmetleri</h2>
-
-    <p>
-      Engin Elektrik olarak elektrik arıza, bakım, tamirat
-      ve tadilat işleriniz için hizmet veriyoruz.
-    </p>
-
-    <h2>Hizmetlerimiz</h2>
-    <ul>
-      <li>Elektrik arıza tespiti ve onarımı</li>
-      <li>Elektrik tesisatı tamiratı</li>
-      <li>Aydınlatma ve priz montajı</li>
-      <li>Sigorta ve elektrik panosu işleri</li>
-      <li>Elektrik bakım ve tadilat işleri</li>
-    </ul>
-
-    <h2>Hizmet Bölgelerimiz</h2>
-    <p>
-      Ümraniye, Sancaktepe, Sarıgazi, Dudullu,
-      Sultanbeyli, Yeni Sahra, Bostancı, Kadıköy,
-      Maltepe, Kartal ve Pendik.
-    </p>
-
-    <h2>İletişim</h2>
-    <p>Elektrik işleriniz için bizi arayabilirsiniz.</p>
-
-    <a class="call" href="tel:05387438011">
-      0538 743 80 11 - Hemen Ara
+    <a class="phone" href="tel:05387438011">
+        ☎ 0538 743 80 11
     </a>
-  </main>
+</header>
 
-  <footer>
-    © 2026 Engin Elektrik - Tüm Hakları Saklıdır
-  </footer>
+<section class="hero">
+    <h2>Güvenilir Teknik Servis</h2>
+    <p>
+        İstanbul Anadolu Yakası'nda elektrik arıza,
+        tamirat, çanak anten, uydu sistemleri ve
+        güvenlik kamerası kurulumu hizmetleri.
+    </p>
+</section>
+
+<main class="container">
+
+    <h2 class="section-title">Hizmetlerimiz</h2>
+
+    <div class="services">
+
+        <div class="service-card">
+            <div class="service-icon">⚡</div>
+            <h3>Elektrik Arıza ve Tamirat</h3>
+            <p>
+                Elektrik arıza tespiti, tesisat,
+                aydınlatma, priz, sigorta ve
+                elektrik bakım onarım hizmetleri.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">📡</div>
+            <h3>Çanak Anten ve Uydu Sistemleri</h3>
+            <p>
+                Çanak anten kurulumu, uydu ayarı,
+                sinyal sorunları, merkezi uydu
+                sistemleri ve kanal ayarlama hizmetleri.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">📹</div>
+            <h3>Güvenlik Kamera Sistemleri</h3>
+            <p>
+                Güvenlik kamerası kurulumu,
+                kamera bağlantıları, kayıt cihazları,
+                uzaktan izleme ve bakım hizmetleri.
+            </p>
+        </div>
+
+    </div>
+
+    <section class="about">
+        <h2>Engin Elektrik Hakkında</h2>
+        <p>
+            Elektrik, uydu ve güvenlik kamera sistemlerinde
+            profesyonel çözümler sunuyoruz.
+            Arıza tespiti, montaj, bakım ve tamirat
+            hizmetlerimiz için bizimle iletişime geçebilirsiniz.
+        </p>
+    </section>
+
+    <section class="areas">
+        <h2 class="section-title">Hizmet Bölgelerimiz</h2>
+        <p>
+            Ümraniye, Sancaktepe, Sarıgazi, Dudullu,
+            Sultanbeyli, Yeni Sahra, Bostancı,
+            Kadıköy, Maltepe, Kartal ve Pendik.
+        </p>
+    </section>
+
+</main>
+
+<section class="contact">
+    <h2>Bizimle İletişime Geçin</h2>
+    <p>Elektrik, uydu ve kamera hizmetleri için hemen arayın.</p>
+    <br>
+    <a href="tel:05387438011">☎ 0538 743 80 11</a>
+</section>
+
+<footer>
+    © 2026 Engin Elektrik - Tüm Hakları Saklıdır.
+</footer>
 
 </body>
 </html>
